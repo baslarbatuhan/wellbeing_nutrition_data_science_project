@@ -1,65 +1,65 @@
 # Wellbeing & Nutrition Data Science Project
 
-Bu proje, beslenme ve sağlık verilerini analiz ederek makine öğrenmesi modelleri ile tahmin ve sınıflandırma işlemleri gerçekleştiren kapsamlı bir veri bilimi projesidir.
+A comprehensive data science project that analyzes nutrition and health data to perform predictions and classifications using machine learning models.
 
-## 📋 Proje Hakkında
+## 📋 About the Project
 
-Bu proje, günlük beslenme alışkanlıkları ve sağlık durumu verilerini kullanarak:
-- Beslenme verilerinin detaylı analizini
-- Sağlık göstergelerinin tahminini
-- Farklı makine öğrenmesi modellerinin karşılaştırmalı performans analizini
-- Veri görselleştirme ve istatistiksel analizleri içermektedir.
+This project uses daily nutrition habits and health status data to perform:
+- Detailed analysis of nutrition data
+- Prediction of health indicators
+- Comparative performance analysis of different machine learning models
+- Data visualization and statistical analyses
 
-## 🛠️ Kullanılan Teknolojiler
+## 🛠️ Technologies Used
 
-### Veri İşleme ve Analiz
-- **Pandas**: Veri manipülasyonu ve analizi
-- **NumPy**: Sayısal hesaplamalar ve array işlemleri
-- **SciPy**: İstatistiksel analizler
+### Data Processing and Analysis
+- **Pandas**: Data manipulation and analysis
+- **NumPy**: Numerical computations and array operations
+- **SciPy**: Statistical analyses
 
-### Veri Görselleştirme
-- **Matplotlib**: Temel grafik ve görselleştirme
-- **Seaborn**: İstatistiksel veri görselleştirme
+### Data Visualization
+- **Matplotlib**: Basic plotting and visualization
+- **Seaborn**: Statistical data visualization
 
-### Makine Öğrenmesi
+### Machine Learning
 - **Scikit-learn**: 
-  - Regression modelleri: Linear Regression, Ridge, Lasso, Random Forest, Gradient Boosting, KNN, SVR
-  - Classification modelleri: Decision Tree, KNN, Naive Bayes, SVM, Random Forest, Gradient Boosting
-  - Model değerlendirme metrikleri ve cross-validation
-  - Veri ön işleme: StandardScaler, SimpleImputer
-  - Pipeline yapıları
+  - Regression models: Linear Regression, Ridge, Lasso, Random Forest, Gradient Boosting, KNN, SVR
+  - Classification models: Decision Tree, KNN, Naive Bayes, SVM, Random Forest, Gradient Boosting
+  - Model evaluation metrics and cross-validation
+  - Data preprocessing: StandardScaler, SimpleImputer
+  - Pipeline structures
 
 - **XGBoost**: Gradient boosting framework
-- **LightGBM**: Hızlı ve verimli gradient boosting
+- **LightGBM**: Fast and efficient gradient boosting
 
-### Ortam
-- **Google Colab**: Bulut tabanlı Jupyter notebook ortamı
+### Environment
+- **Google Colab**: Cloud-based Jupyter notebook environment
 
-## 📊 Veri Setleri
+## 📊 Datasets
 
-Proje aşağıdaki veri setlerini kullanmaktadır:
-- **Nutrition Dataset**: Günlük beslenme verileri (kalori, protein, karbonhidrat, yağ, lif, şeker, sodyum, kolesterol vb.)
-- **Wellbeing Dataset**: Sağlık ve refah göstergeleri
-- **Meals Dataset**: 5000 kullanıcının 14 günlük yemek verileri
-- **Wellbeing Dataset**: 5000 kullanıcının 14 günlük sağlık durumu verileri
+The project uses the following datasets:
+- **Nutrition Dataset**: Daily nutrition data (calories, protein, carbohydrates, fat, fiber, sugar, sodium, cholesterol, etc.)
+- **Wellbeing Dataset**: Health and wellness indicators
+- **Meals Dataset**: 14-day meal data for 5000 users
+- **Wellbeing Dataset**: 14-day health status data for 5000 users
 
-## 🎯 Proje Özellikleri
+## 🎯 Project Features
 
-### 1. Veri Ön İşleme
-- Eksik veri analizi ve doldurma
-- Veri temizleme ve dönüştürme
-- Özellik mühendisliği
-- Veri normalizasyonu ve standardizasyonu
+### 1. Data Preprocessing
+- Missing data analysis and imputation
+- Data cleaning and transformation
+- Feature engineering
+- Data normalization and standardization
 
-### 2. Keşifsel Veri Analizi (EDA)
-- Veri setlerinin istatistiksel özetleri
-- Korelasyon analizleri
-- Dağılım ve trend analizleri
-- Görselleştirmeler ile veri keşfi
+### 2. Exploratory Data Analysis (EDA)
+- Statistical summaries of datasets
+- Correlation analyses
+- Distribution and trend analyses
+- Data exploration through visualizations
 
-### 3. Makine Öğrenmesi Modelleri
+### 3. Machine Learning Models
 
-#### Regression Modelleri
+#### Regression Models
 - Linear Regression
 - Ridge Regression
 - Lasso Regression
@@ -70,7 +70,7 @@ Proje aşağıdaki veri setlerini kullanmaktadır:
 - XGBoost Regressor
 - LightGBM Regressor
 
-#### Classification Modelleri
+#### Classification Models
 - Decision Tree Classifier
 - K-Nearest Neighbors Classifier
 - Gaussian Naive Bayes
@@ -80,41 +80,33 @@ Proje aşağıdaki veri setlerini kullanmaktadır:
 - XGBoost Classifier
 - LightGBM Classifier
 
-### 4. Model Değerlendirme
-- Cross-validation ile model performans değerlendirmesi
-- GridSearchCV ile hiperparametre optimizasyonu
-- Regression metrikleri: MSE, MAE, R² Score
-- Classification metrikleri: Accuracy, Precision, Recall, F1-Score
-- Confusion Matrix analizleri
+### 4. Model Evaluation
+- Model performance evaluation with cross-validation
+- Hyperparameter optimization with GridSearchCV
+- Regression metrics: MSE, MAE, R² Score
+- Classification metrics: Accuracy, Precision, Recall, F1-Score
+- Confusion Matrix analyses
 
-## 📁 Proje Yapısı
+## 📁 Project Structure
 
 ```
 wellbeing_nutrition_data_science_project/
 │
-├── wellbeing_nutrition_data_science_project.ipynb  # Ana Jupyter notebook
-└── README.md                                        # Proje dokümantasyonu
+├── wellbeing_nutrition_data_science_project.ipynb  # Main Jupyter notebook
+└── README.md                                        # Project documentation
 ```
 
-## 🚀 Kullanım
+## 🚀 Usage
 
-1. Projeyi klonlayın veya indirin
-2. Google Colab veya Jupyter Notebook ortamında açın
-3. Gerekli kütüphanelerin yüklü olduğundan emin olun:
+1. Clone or download the project
+2. Open it in Google Colab or Jupyter Notebook environment
+3. Ensure required libraries are installed:
    ```python
    pip install pandas numpy matplotlib seaborn scikit-learn scipy xgboost lightgbm
    ```
-4. Veri setlerini yükleyin (Google Drive'dan veya lokal dosyalardan)
-5. Notebook'u hücre hücre çalıştırın
+4. Load the datasets (from Google Drive or local files)
+5. Run the notebook cell by cell
 
-## 📈 Sonuçlar
+## 📈 Results
 
-Proje, farklı makine öğrenmesi modellerinin performanslarını karşılaştırarak en iyi modeli belirler ve detaylı analiz sonuçları sunar.
-
-## 👤 Yazar
-
-Batuhan Başlar
-
-## 📝 Lisans
-
-Bu proje eğitim amaçlıdır.
+The project compares the performance of different machine learning models to determine the best model and provides detailed analysis results.
